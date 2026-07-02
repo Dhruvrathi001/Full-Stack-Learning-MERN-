@@ -1,0 +1,15 @@
+1. Initlize a project with npm (i.e npm init -y)
+
+2. Express install (i.e npm i express)
+
+3. Dynamic routing
+    3.1. Dynamic routing itself.
+    3.2. how to get data coming from frontend at backend route.
+
+4. Setting up parsers for form.
+
+5. Setting up ejs for ejs pages
+    5.1. Install ejs from npm
+    5.2. Setup ejs as a 'views' engine
+
+6. Setting up public static files.

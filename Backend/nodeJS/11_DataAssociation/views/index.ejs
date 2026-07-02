@@ -1,0 +1,19 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <div class="w-full h-screen bg-zinc-800 text-white/70">
+        <form method="post" action="/create" class="p-5">
+            <input  class="px-3 py-2 rounded-md bg-transparent border-2 border-zinc-950 outline:none" type="text" name="username" placeholder="Username" />
+            <input  class="px-3 py-2 rounded-md bg-transparent border-2 border-zinc-950 outline:none" type="email" name="email" placeholder="Email" />
+            <input  class="px-3 py-2 rounded-md bg-transparent border-2 border-zinc-950 outline:none" type="password" name="password" placeholder="Password" />
+            <input  class="px-3 py-2 rounded-md bg-transparent border-2 border-zinc-950 outline:none" type="number" name="age" placeholder="Age" />
+            <button class="m-2 p-2 rounded bg-blue-600 hover:bg-blue-700" type="submit">Create Account</button>
+        </form>
+    </div>
+  </body>
+</html>

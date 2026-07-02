@@ -1,0 +1,68 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Login</title>
+  </head>
+
+  <body class="bg-zinc-950">
+    <div class="min-h-screen w-full flex items-center justify-center px-4">
+
+      <!-- Card -->
+      <div class="w-full max-w-md rounded-2xl border border-white/10 bg-zinc-900/60 backdrop-blur p-6 shadow-2xl">
+
+        <!-- Header -->
+        <div class="mb-6">
+          <h1 class="text-2xl font-semibold text-white">Login to your account</h1>
+          <p class="mt-1 text-sm text-white/50">
+            Enter your email and password to continue.
+          </p>
+        </div>
+
+        <!-- Form -->
+        <form method="post" action="/login" class="space-y-4">
+
+          <div>
+            <label class="text-sm text-white/70">Email</label>
+            <input
+              class="mt-2 w-full px-3 py-2 rounded-lg bg-zinc-950/60 border border-white/10 text-white placeholder:text-white/30 outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-500/20 transition"
+              type="email"
+              name="email"
+              placeholder="Enter your email"
+              required
+            />
+          </div>
+
+          <div>
+            <label class="text-sm text-white/70">Password</label>
+            <input
+              class="mt-2 w-full px-3 py-2 rounded-lg bg-zinc-950/60 border border-white/10 text-white placeholder:text-white/30 outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-500/20 transition"
+              type="password"
+              name="password"
+              placeholder="Enter your password"
+              required
+            />
+          </div>
+
+          <button
+            class="w-full mt-2 py-2.5 rounded-lg bg-blue-600 hover:bg-blue-700 text-white font-medium transition"
+            type="submit"
+          >
+            Login
+          </button>
+
+          <!-- Footer -->
+          <p class="text-center text-sm text-white/40 mt-3">
+            Don’t have an account?
+            <a href="/" class="text-blue-400 hover:text-blue-300 font-medium">
+              Create one
+            </a>
+          </p>
+
+        </form>
+      </div>
+    </div>
+  </body>
+</html>

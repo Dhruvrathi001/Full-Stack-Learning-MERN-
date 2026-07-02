@@ -1,0 +1,47 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Already Registered</title>
+  </head>
+
+  <body class="bg-zinc-950 text-white">
+    <div class="min-h-screen w-full flex items-center justify-center px-4">
+      
+      <div class="w-full max-w-md rounded-2xl border border-white/10 bg-zinc-900/60 backdrop-blur p-6 shadow-2xl text-center">
+
+        <!-- Icon -->
+        <div class="mx-auto w-14 h-14 rounded-full bg-yellow-600/15 border border-yellow-500/20 flex items-center justify-center">
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-7 h-7 text-yellow-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+          </svg>
+        </div>
+
+        <!-- Text -->
+        <h1 class="mt-5 text-2xl font-semibold">User Already Registered</h1>
+        <p class="mt-2 text-sm text-white/50">
+          An account with this email already exists. Please login instead.
+        </p>
+
+        <!-- Buttons -->
+        <div class="mt-6 flex gap-3 justify-center">
+          <a href="/login" class="px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 transition font-medium">
+            Go to Login
+          </a>
+
+          <a href="/" class="px-5 py-2.5 rounded-xl bg-white/10 hover:bg-white/15 transition font-medium">
+            Back to Register
+          </a>
+        </div>
+
+        <!-- Footer -->
+        <p class="mt-6 text-xs text-white/40">
+          Tip: Try a different email if you want to create a new account.
+        </p>
+      </div>
+
+    </div>
+  </body>
+</html>
